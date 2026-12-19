@@ -1,0 +1,4 @@
+#inline-text { color: blue; }
+.note { font-weight: bold; }
+p, h1 { margin: 10px; }
+div > p { color: green; }
